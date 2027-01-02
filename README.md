@@ -18,3 +18,11 @@
 <img width="690" height="875" alt="image" src="https://github.com/user-attachments/assets/8f994497-ad6e-4d3b-803a-6a5fb1665347" />
 
 ---
+
+## Circuit Diagram
+
+<img width="500" height="360" alt="image" src="https://github.com/user-attachments/assets/b5c7c632-c536-46b6-9a12-e1941312d88b" />
+
+---
+## Tutorial Website
+https://how2electronics.com/interfacing-lora-sx1278-stm32-sender-receiver/
